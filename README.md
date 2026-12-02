@@ -8,6 +8,8 @@
 
 A luxury furniture storefront built as a complete lead-generation system: editorial design, an AI design concierge, a lead database, and conversion tracking that measures every enquiry.
 
+### [▶ View the live site](https://aravel-room-stories.lovable.app/)
+
 ![React](https://img.shields.io/badge/React_19-14110f?style=flat-square&logo=react&logoColor=61dafb)
 ![TypeScript](https://img.shields.io/badge/TypeScript-14110f?style=flat-square&logo=typescript&logoColor=3178c6)
 ![Tailwind](https://img.shields.io/badge/Tailwind_v4-14110f?style=flat-square&logo=tailwindcss&logoColor=38bdf8)
