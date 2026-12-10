@@ -1,10 +1,7 @@
 <div align="center">
 
-<img src="src/assets/hero.jpg" alt="Sunlit living room with a cognac leather sofa, travertine coffee table and brass arc lamp" width="100%" />
+<img src="docs/images/banner.jpg" alt="Maison Aravel: furniture composed to be inherited. A luxury storefront concept with an AI concierge, lead funnel and conversion tracking." width="100%" />
 
-# MAISON ARAVEL
-
-### *Furniture composed to be inherited.*
 
 A luxury furniture storefront built as a complete lead-generation system: editorial design, an AI design concierge, a lead database, and conversion tracking that measures every enquiry.
 
